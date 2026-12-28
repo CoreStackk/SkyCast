@@ -32,4 +32,9 @@ npm run dev
 
 Weather data provided by Open-Meteo.
 
+# Live Demo :
+
+Check out SkyCast Pro here:
+☀️ Open SkyCast Pro
+
 # 👩‍💻 Author: Mahin Vohra.
