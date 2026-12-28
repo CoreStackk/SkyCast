@@ -35,6 +35,6 @@ Weather data provided by Open-Meteo.
 # Live Demo :
 
 Check out SkyCast Pro here:
-☀️ Open SkyCast Pro
+https://CoreStackk.github.io/SkyCast/
 
 # 👩‍💻 Author: Mahin Vohra.
